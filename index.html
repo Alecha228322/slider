@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>slider</title>
+</head>
+<body>
+  
+  <div class="conteiner">
+    <div class="slides">
+        <div class="slide">
+            <img src="1.jpg"  alt="">
+            <img src="2.jpg"  alt="">
+            <img src="3.jpg"  alt="">
+            <img src="4.jpg"  alt="">
+            <img src="5.jpg"  alt="">
+        </div>
+    </div>
+    <div class="controls">
+      <div class="vperednaz">
+        <button class="btnst" id="btn1">→</button>
+        <button class="btnst" id="btn2">←</button>
+      </div>
+      <button class="btnst" id="autobtn1">Авто Вперёд</button>
+      <button class="btnst" id="stop">Стоп</button>
+      <button class="btnst" id="autobtn2">Авто Назад</button>
+      
+    </div>
+    
+    <div class="gotocontainer">
+      <input class="btnst" type="number" id="slideNumber" min="1" max="5" />
+      <button class="btnst" id="gobtn">Перейти к слайду</button>
+      <div id="error"></div>
+    </div>
+  </div>
+  
+    <script src="script.js"></script>
+</body>
+</html>
